@@ -20,6 +20,8 @@ API sử dụng: Clipboard, Keyboard.
 | --- |
 | <img src="images/dan.png" width="250"> |
 
+Khung xem web của Expo Snack không cấp quyền Clipboard nên sao chép hoặc dán ở đó có thể bị từ chối. Hãy thử trên điện thoại hoặc chạy trên máy.
+
 ## Các dòng code dùng API
 
 Sao chép, ẩn bàn phím và kiểm tra nội dung, trong [App.js](App.js):
