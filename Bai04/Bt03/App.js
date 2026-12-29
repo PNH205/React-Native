@@ -1,10 +1,11 @@
 // Bài 04 - Bt03: StudentApp, quản lý sinh viên bằng SQLite
 // Sinh viên: Phạm Ngọc Hiếu - MSSV: CDCNTT18B12 - Lớp: CDCNTT18B
 import { useEffect, useState } from 'react';
-import { ActivityIndicator, StyleSheet, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import AppDialog, { showDialog } from './components/AppDialog';
+import Opening from './components/Opening';
 import TabBar from './components/TabBar';
 import { addClass, deleteClass, getClasses, updateClass } from './db/classes';
 import { addSampleData } from './db/sample';
@@ -78,7 +79,7 @@ export default function App() {
   };
 
   let content = null;
-  if (!classes) content = <ActivityIndicator style={styles.loading} size="large" color="#4B23D1" accessibilityLabel="Đang mở cơ sở dữ liệu" />;
+  if (!classes) content = <Opening />;
   else if (form) content = <StudentForm student={form.student} classes={classes} defaultClassId={filter.classId} onSave={saveStudent} onDelete={askDeleteStudent} onClose={() => setForm(null)} onError={showError} />;
   else if (tab === 'students') {
     content = (
@@ -109,5 +110,4 @@ export default function App() {
 const styles = StyleSheet.create({
   screen: { flex: 1, alignItems: 'center', backgroundColor: '#FFFFFF' },
   frame: { flex: 1, width: '100%', maxWidth: 600 },
-  loading: { flex: 1 },
 });

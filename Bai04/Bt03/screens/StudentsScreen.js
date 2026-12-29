@@ -26,7 +26,7 @@ export default function StudentsScreen({ classes, filter, onFilter, onAdd, onOpe
     return () => {
       active = false;
     };
-  }, [query, classId, sort, classes]);
+  }, [query, classId, sort, classes, onError]);
 
   if (classes.length === 0) {
     return (
