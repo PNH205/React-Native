@@ -72,7 +72,7 @@ Thẻ sản phẩm, nhận `name`, `image`, `price`, `description`, `color`, `qu
 | --- | --- |
 | <img src="images/ProductCard-truoc.png" width="270"> | <img src="images/ProductCard-sau.png" width="270"> |
 
-Khi chưa có style, hình hiện theo kích thước gốc nên tràn khỏi thẻ. `width: '100%'`, `height: 158` và `resizeMode="contain"` thu hình vừa khung. Giá và nút thêm nằm hai đầu một hàng nhờ `justifyContent: 'space-between'`.
+Hình tải từ mạng không tự có kích thước nên khi chưa có style thì không hiện. `width: '100%'` và `height: 158` cho hình chỗ hiển thị, `resizeMode="contain"` giữ đúng tỉ lệ. Giá và nút thêm nằm hai đầu một hàng nhờ `justifyContent: 'space-between'`.
 
 Các dòng style:
 

@@ -10,7 +10,7 @@ export default function HomeScreen({ navigation }) {
       <View style={styles.banner}>
         <Text style={styles.title} accessibilityRole="header">Đặt lịch chăm sóc thú cưng</Text>
         <View style={styles.row}>
-          <Text style={styles.text}>Chọn dịch vụ, ngày và giờ chỉ trong một phút.</Text>
+          <Text style={styles.text}>Chọn dịch vụ, ngày và giờ.</Text>
           <Image source={services[1].image} style={styles.image} resizeMode="contain" />
         </View>
       </View>
