@@ -24,7 +24,7 @@ API sử dụng: AsyncStorage, AppState, Clipboard, Keyboard, PanResponder, Aler
 | --- |
 | <img src="images/khoi-phuc.png" width="250"> |
 
-Trên điện thoại, hộp thoại là `Alert.alert` của hệ thống nên trông khác ảnh. React Native Web không hỗ trợ `Alert.alert`, vì vậy [components/AppDialog.js](components/AppDialog.js) hiện hộp thoại riêng khi chạy trên web. Ảnh trong bài chụp từ bản web. Các ghi chú trong ảnh là nội dung mẫu. Khung xem web của Expo Snack không cấp quyền Clipboard nên sao chép hoặc dán ở đó có thể bị từ chối. Hãy thử trên điện thoại hoặc chạy trên máy.
+Trên điện thoại, hộp thoại là `Alert.alert` của hệ thống nên trông khác ảnh. React Native Web không hỗ trợ `Alert.alert`, vì vậy [components/AppDialog.js](components/AppDialog.js) hiện hộp thoại riêng khi chạy trên web. Ảnh trong bài chụp từ bản web. Các ghi chú trong ảnh là nội dung mẫu. Khung xem web của Expo Snack chặn việc đọc Clipboard nên nút Dán báo không được phép. Bấm biểu tượng mở cửa sổ mới bên phải nút Web thì dán được.
 
 ## Các dòng code dùng API
 

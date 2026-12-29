@@ -20,7 +20,7 @@ API sử dụng: expo-location, AsyncStorage, AppState, Clipboard, Alert.
 | --- | --- |
 | <img src="images/xac-nhan-ket-thuc.png" width="250"> | <img src="images/lich-su.png" width="250"> |
 
-Ảnh trong bài dùng tọa độ giả lập trên trình duyệt, không phải chuyến đi thật. Ứng dụng chỉ theo dõi khi đang mở, xuống nền thì tạm dừng và nối tiếp khi quay lại. Trên điện thoại, hộp thoại là `Alert.alert` của hệ thống nên trông khác ảnh. React Native Web không hỗ trợ `Alert.alert`, vì vậy [components/AppDialog.js](components/AppDialog.js) hiện hộp thoại riêng khi chạy trên web. Ảnh trong bài chụp từ bản web. Khung xem web của Expo Snack không cấp quyền Clipboard nên sao chép hoặc dán ở đó có thể bị từ chối. Hãy thử trên điện thoại hoặc chạy trên máy.
+Ảnh trong bài dùng tọa độ giả lập trên trình duyệt, không phải chuyến đi thật. Ứng dụng chỉ theo dõi khi đang mở, xuống nền thì tạm dừng và nối tiếp khi quay lại. Trên điện thoại, hộp thoại là `Alert.alert` của hệ thống nên trông khác ảnh. React Native Web không hỗ trợ `Alert.alert`, vì vậy [components/AppDialog.js](components/AppDialog.js) hiện hộp thoại riêng khi chạy trên web. Ảnh trong bài chụp từ bản web.
 
 ## Các dòng code dùng API
 

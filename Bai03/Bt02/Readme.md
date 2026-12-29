@@ -20,7 +20,7 @@ API sử dụng: Clipboard, Keyboard.
 | --- |
 | <img src="images/dan.png" width="250"> |
 
-Khung xem web của Expo Snack không cấp quyền Clipboard nên sao chép hoặc dán ở đó có thể bị từ chối. Hãy thử trên điện thoại hoặc chạy trên máy.
+Khung xem web của Expo Snack chặn việc đọc Clipboard nên nút Dán báo không được phép. Bấm biểu tượng mở cửa sổ mới bên phải nút Web thì dán được.
 
 ## Các dòng code dùng API
 
