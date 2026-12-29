@@ -1,5 +1,8 @@
 {
   "name": "react-native-bai-tap",
   "private": true,
-  "workspaces": ["Bai02/*"]
+  "workspaces": [
+    "Bai02/*",
+    "Bai03/*"
+  ]
 }
