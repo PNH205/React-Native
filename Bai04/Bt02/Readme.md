@@ -4,7 +4,7 @@
 - MSSV: CDCNTT18B12
 - Lớp: CDCNTT18B
 
-**Link ứng dụng từ Expo:** [NotebookApp trên Expo Snack](https://snack.expo.dev/?name=NotebookApp&sdkVersion=58.0.0&platform=web&dependencies=%40expo%2Fvector-icons%40%5E15.0.2%2Cexpo-file-system%40~58.0.18%2Cexpo-status-bar%40~58.0.6%2Creact-native-safe-area-context%40~5.11.1&files=%7B%22App.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2FApp.js%22%7D%2C%22components%2FAppDialog.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fcomponents%2FAppDialog.js%22%7D%2C%22components%2FButton.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fcomponents%2FButton.js%22%7D%2C%22components%2FCategoryCounts.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fcomponents%2FCategoryCounts.js%22%7D%2C%22components%2FNoteCard.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fcomponents%2FNoteCard.js%22%7D%2C%22components%2FScreenTitle.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fcomponents%2FScreenTitle.js%22%7D%2C%22components%2FSearchBox.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fcomponents%2FSearchBox.js%22%7D%2C%22data%2FfileStore.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fdata%2FfileStore.js%22%7D%2C%22data%2FfileStore.web.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fdata%2FfileStore.web.js%22%7D%2C%22data%2Fnotes.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fdata%2Fnotes.js%22%7D%2C%22hooks%2FuseBack.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fhooks%2FuseBack.js%22%7D%2C%22hooks%2FuseNotebook.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fhooks%2FuseNotebook.js%22%7D%2C%22screens%2FDataScreen.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fscreens%2FDataScreen.js%22%7D%2C%22screens%2FEditorScreen.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fscreens%2FEditorScreen.js%22%7D%2C%22screens%2FListScreen.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fscreens%2FListScreen.js%22%7D%7D)
+**Link ứng dụng từ Expo:** [NotebookApp trên Expo Snack](https://snack.expo.dev/?name=NotebookApp&sdkVersion=58.0.0&platform=web&dependencies=%40expo%2Fvector-icons%40%5E15.0.2%2Cexpo-file-system%2Flegacy%40~58.0.18%2Cexpo-status-bar%40~58.0.6%2Creact-native-safe-area-context%40~5.11.1&files=%7B%22App.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2FApp.js%22%7D%2C%22components%2FAppDialog.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fcomponents%2FAppDialog.js%22%7D%2C%22components%2FButton.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fcomponents%2FButton.js%22%7D%2C%22components%2FCategoryCounts.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fcomponents%2FCategoryCounts.js%22%7D%2C%22components%2FNoteCard.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fcomponents%2FNoteCard.js%22%7D%2C%22components%2FScreenTitle.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fcomponents%2FScreenTitle.js%22%7D%2C%22components%2FSearchBox.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fcomponents%2FSearchBox.js%22%7D%2C%22data%2FfileStore.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fdata%2FfileStore.js%22%7D%2C%22data%2FfileStore.web.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fdata%2FfileStore.web.js%22%7D%2C%22data%2Fnotes.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fdata%2Fnotes.js%22%7D%2C%22hooks%2FuseBack.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fhooks%2FuseBack.js%22%7D%2C%22hooks%2FuseNotebook.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fhooks%2FuseNotebook.js%22%7D%2C%22screens%2FDataScreen.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fscreens%2FDataScreen.js%22%7D%2C%22screens%2FEditorScreen.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fscreens%2FEditorScreen.js%22%7D%2C%22screens%2FListScreen.js%22%3A%7B%22type%22%3A%22CODE%22%2C%22url%22%3A%22https%3A%2F%2Fraw.githubusercontent.com%2FPNH205%2FReact-Native%2Fmain%2FBai04%2FBt02%2Fscreens%2FListScreen.js%22%7D%7D)
 
 Thêm, sửa, xóa và tìm ghi chú. Mỗi ghi chú có mã, tiêu đề, nội dung, danh mục và ngày cập nhật. Danh sách được lưu trong tệp `notes.json`, bản sao lưu nằm trong `notes-backup.json`. Nếu tệp bị hỏng, ứng dụng giữ lại bản hỏng trong `notes-loi.json` rồi mở sổ tay trống để khôi phục.
 
@@ -31,24 +31,16 @@ Thư viện: `expo-file-system`.
 Đọc và ghi tệp bằng expo-file-system, trong [data/fileStore.js](data/fileStore.js):
 
 ```jsx
-const open = (name) => new File(Paths.document, name);
+const path = (name) => documentDirectory + name;
 
 // Trả về null nếu tệp chưa tồn tại
 const read = async (name) => {
-  const file = open(name);
-  return file.exists ? file.text() : null;
+  const { exists } = await getInfoAsync(path(name));
+  return exists ? readAsStringAsync(path(name)) : null;
 };
 
-const write = async (name, text) => {
-  const file = open(name);
-  if (!file.exists) file.create();
-  file.write(text);
-};
-
-const remove = async (name) => {
-  const file = open(name);
-  if (file.exists) file.delete();
-};
+const write = (name, text) => writeAsStringAsync(path(name), text);
+const remove = (name) => deleteAsync(path(name), { idempotent: true });
 
 export default { read, write, remove };
 ```
