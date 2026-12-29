@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { Animated, Platform, StyleSheet, Text, View } from 'react-native';
-import Ionicons from '@expo/vector-icons/Ionicons';
+import { Ionicons } from '@expo/vector-icons';
 import useReducedMotion from './useReducedMotion';
 
 const useNativeDriver = Platform.OS !== 'web';

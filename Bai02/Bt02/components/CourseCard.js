@@ -1,5 +1,5 @@
 import { StyleSheet, Text, View } from 'react-native';
-import Ionicons from '@expo/vector-icons/Ionicons';
+import { Ionicons } from '@expo/vector-icons';
 
 // Một môn học và tiến độ, nhận dữ liệu qua props
 export default function CourseCard({ name, done, total, icon, color }) {

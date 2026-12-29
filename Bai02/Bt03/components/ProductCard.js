@@ -1,5 +1,5 @@
 import { Image, Pressable, StyleSheet, Text, View } from 'react-native';
-import Ionicons from '@expo/vector-icons/Ionicons';
+import { Ionicons } from '@expo/vector-icons';
 import { formatPrice } from '../data/products';
 
 // Thẻ sản phẩm dùng lại được: mọi nội dung đều nhận qua props

@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { Animated, Platform, Pressable, StyleSheet, Text } from 'react-native';
-import Ionicons from '@expo/vector-icons/Ionicons';
+import { Ionicons } from '@expo/vector-icons';
 
 const useNativeDriver = Platform.OS !== 'web';
 

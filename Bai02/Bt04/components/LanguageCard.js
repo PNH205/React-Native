@@ -1,5 +1,5 @@
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import Ionicons from '@expo/vector-icons/Ionicons';
+import { Ionicons } from '@expo/vector-icons';
 import { INK, SOFT, SURFACE, TEXT } from '../theme';
 
 // Một dòng trong danh sách, bấm vào để xem chi tiết
