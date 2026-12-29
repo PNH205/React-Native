@@ -1,7 +1,7 @@
 // Bài 02 - Bt09: FlashCardApp, học từ vựng bằng thẻ lật
 // Sinh viên: Phạm Ngọc Hiếu - MSSV: CDCNTT18B12 - Lớp: CDCNTT18B
 import { useEffect, useState } from 'react';
-import { BackHandler, StyleSheet, View } from 'react-native';
+import { BackHandler, Platform, StyleSheet, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { decks } from './data/decks';
@@ -13,7 +13,7 @@ export default function App() {
 
   // Nút quay lại của Android đưa về màn hình chọn bộ từ
   useEffect(() => {
-    if (!deck) return;
+    if (!deck || Platform.OS === 'web') return;
     const sub = BackHandler.addEventListener('hardwareBackPress', () => {
       setDeck(null);
       return true;

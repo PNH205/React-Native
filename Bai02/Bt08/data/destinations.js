@@ -1,7 +1,7 @@
 // Hình được vẽ riêng cho bài, nằm trong thư mục assets của bài này trên GitHub.
 // Tên tỉnh, thành theo địa giới từ ngày 1/7/2025.
 const IMAGES = 'https://raw.githubusercontent.com/PNH205/React-Native/main/Bai02/Bt08/assets/';
-const picture = (name) => ({ uri: `${IMAGES}${name}.png` });
+export const picture = (name) => ({ uri: `${IMAGES}${name}.png` });
 
 export const CATEGORIES = ['Tất cả', 'Biển đảo', 'Núi rừng', 'Di sản'];
 

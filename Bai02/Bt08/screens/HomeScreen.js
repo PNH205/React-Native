@@ -5,10 +5,11 @@ import CategoryList from '../components/CategoryList';
 import DestinationCard from '../components/DestinationCard';
 import TravelHeader from '../components/TravelHeader';
 import { useAppState } from '../data/AppState';
-import { CATEGORIES, destinations, findDestination } from '../data/destinations';
+import { CATEGORIES, destinations, findDestination, picture } from '../data/destinations';
 import { INK, PAGE, SUN } from '../theme';
 
 const featured = findDestination('phu-quoc');
+const banner = picture('banner');
 
 export default function HomeScreen({ navigation }) {
   const [category, setCategory] = useState(CATEGORIES[0]);
@@ -26,7 +27,7 @@ export default function HomeScreen({ navigation }) {
         showsVerticalScrollIndicator={false}
         ListHeaderComponent={
           <View style={styles.top}>
-            <ImageBackground source={featured.image} style={styles.banner} imageStyle={styles.bannerImage}>
+            <ImageBackground source={banner} style={styles.banner} imageStyle={styles.bannerImage}>
               <Text style={styles.bannerTitle}>Đón hoàng hôn ở {featured.name}</Text>
               <Pressable onPress={() => open(featured.id)} accessibilityRole="button" accessibilityLabel="Xem điểm nổi bật" style={styles.button}>
                 <Text style={styles.buttonText}>Xem điểm đến</Text>

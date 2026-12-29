@@ -49,7 +49,6 @@ function Menu() {
     <Drawer.Navigator
       screenOptions={{
         headerShown: false,
-        drawerPosition: 'right',
         drawerType: 'front',
         drawerActiveTintColor: '#FFFFFF',
         drawerActiveBackgroundColor: TEAL,
