@@ -30,6 +30,14 @@
 | [Bt06](Bai03/Bt06) | Quản lý ghi chú không cần mạng | OfflineNoteApp |
 | [Bt07](Bai03/Bt07) | Nhật ký hành trình GPS | GPSApp |
 
+## Bài 04: Cơ sở dữ liệu và lưu trữ trên thiết bị di động
+
+| Bài tập | Nội dung | Tên ứng dụng |
+| --- | --- | --- |
+| [Bt01](Bai04/Bt01) | Ứng dụng cài đặt cá nhân | SettingsApp |
+| [Bt02](Bai04/Bt02) | Ứng dụng sổ tay cá nhân | NotebookApp |
+| [Bt03](Bai04/Bt03) | Ứng dụng quản lý sinh viên | StudentApp |
+
 ## Cách chạy
 
 ```bash
