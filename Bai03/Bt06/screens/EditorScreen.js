@@ -103,7 +103,7 @@ export default function EditorScreen({ original, draft, onSave, onClose }) {
       </View>
       {message !== '' && <Text style={styles.message} accessibilityLiveRegion="polite">{message}</Text>}
       <ScrollView style={styles.scroll} contentContainerStyle={styles.content} keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets>
-        <TextInput value={note.title} onChangeText={(title) => change({ title })} placeholder="Tiêu đề" placeholderTextColor="#4D4D4D" accessibilityLabel="Tiêu đề" maxLength={100} style={[styles.input, styles.title]} />
+        <TextInput value={note.title} onChangeText={(title) => change({ title: title.replace(/\n/g, ' ') })} multiline submitBehavior="blurAndSubmit" placeholder="Tiêu đề" placeholderTextColor="#4D4D4D" accessibilityLabel="Tiêu đề" maxLength={100} style={[styles.input, styles.title]} />
         <TextInput value={note.content} onChangeText={(content) => change({ content })} placeholder="Viết ghi chú ở đây" placeholderTextColor="#4D4D4D" accessibilityLabel="Nội dung" multiline style={[styles.input, styles.text]} />
       </ScrollView>
       <View style={styles.categories}>
@@ -133,7 +133,7 @@ const styles = StyleSheet.create({
   scroll: { flex: 1 },
   content: { flexGrow: 1, paddingHorizontal: 22, paddingTop: 10, paddingBottom: 20 },
   input: { outlineWidth: 0, outlineStyle: 'solid', color: '#1A1A1A' },
-  title: { minHeight: 60, fontSize: 32, fontWeight: '800', letterSpacing: -0.9 },
+  title: { minHeight: 56, marginBottom: 8, overflow: 'hidden', fieldSizing: 'content', fontSize: 32, lineHeight: 40, fontWeight: '800', letterSpacing: -0.9 },
   text: { flex: 1, minHeight: 220, fontSize: 19, lineHeight: 29, textAlignVertical: 'top' },
   categories: { paddingVertical: 12, backgroundColor: '#FFFFFF' },
 });

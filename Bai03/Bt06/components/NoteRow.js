@@ -13,12 +13,23 @@ export default function NoteRow({ note, onOpen, onDelete, onToggle }) {
   const actions = useRef({});
   actions.current = { onDelete, onToggle };
 
+  const swiping = useRef(false);
+
   const pan = useRef(null);
   if (!pan.current) {
-    const back = () => Animated.spring(x, { toValue: 0, friction: 7, useNativeDriver: !web }).start();
+    const back = () => {
+      Animated.spring(x, { toValue: 0, friction: 7, useNativeDriver: !web }).start();
+      // Trình duyệt vẫn gửi sự kiện nhấn ngay sau khi vuốt, đợi qua sự kiện đó
+      setTimeout(() => {
+        swiping.current = false;
+      }, 50);
+    };
     pan.current = PanResponder.create({
       // Chỉ nhận khi kéo ngang rõ ràng, để danh sách vẫn cuộn dọc được
       onMoveShouldSetPanResponderCapture: (_, g) => Math.abs(g.dx) > 10 && Math.abs(g.dx) > Math.abs(g.dy) * 2,
+      onPanResponderGrant: () => {
+        swiping.current = true;
+      },
       onPanResponderTerminationRequest: () => false,
       onPanResponderMove: (_, g) => x.setValue(Math.max(-150, Math.min(150, g.dx))),
       onPanResponderRelease: (_, g) => {
@@ -37,12 +48,12 @@ export default function NoteRow({ note, onOpen, onDelete, onToggle }) {
         <Text style={styles.behindText}>{note.important ? 'Bỏ đánh dấu' : 'Quan trọng'}</Text>
       </Animated.View>
       <Animated.View style={[styles.behind, styles.trash, { opacity: x.interpolate({ inputRange: [-1, 0], outputRange: [1, 0], extrapolate: 'clamp' }) }]}>
-        <Text style={styles.behindText}>Xóa</Text>
         <Ionicons name="trash" size={28} color="#FFFFFF" />
+        <Text style={styles.behindText}>Xóa</Text>
       </Animated.View>
       <Animated.View {...pan.current.panHandlers} style={[web && styles.web, { transform: [{ translateX: x }] }]}>
         <Pressable
-          onPress={onOpen}
+          onPress={() => !swiping.current && onOpen()}
           accessibilityRole="button"
           accessibilityLabel={`Mở ghi chú ${note.title || note.content}`}
           accessibilityActions={[{ name: 'delete', label: 'Xóa' }, { name: 'star', label: 'Đánh dấu quan trọng' }]}
@@ -62,9 +73,9 @@ export default function NoteRow({ note, onOpen, onDelete, onToggle }) {
 
 const styles = StyleSheet.create({
   row: { overflow: 'hidden', backgroundColor: '#FFFFFF' },
-  behind: { position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 22 },
-  star: { justifyContent: 'flex-start', backgroundColor: '#1A1A1A' },
-  trash: { justifyContent: 'flex-end', backgroundColor: '#C62828' },
+  behind: { position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, justifyContent: 'center', gap: 4, paddingHorizontal: 14 },
+  star: { alignItems: 'flex-start', backgroundColor: '#1A1A1A' },
+  trash: { alignItems: 'flex-end', backgroundColor: '#C62828' },
   behindText: { fontSize: 16, fontWeight: '800', color: '#FFFFFF' },
   web: { touchAction: 'pan-y', userSelect: 'none' },
   note: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 104, paddingHorizontal: 22, paddingVertical: 18 },

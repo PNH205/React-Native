@@ -18,6 +18,18 @@
 | [Bt09](Bai02/Bt09) | Flashcard học từ vựng | FlashCardApp |
 | [Bt10](Bai02/Bt10) | Giỏ hàng mini với Redux | ShoppingApp |
 
+## Bài 03: Sử dụng các API
+
+| Bài tập | Nội dung | Tên ứng dụng |
+| --- | --- | --- |
+| [Bt01](Bai03/Bt01) | Xác nhận thao tác bằng Alert | AllertApp |
+| [Bt02](Bai03/Bt02) | Sao chép và dán văn bản | ClipboardApp |
+| [Bt03](Bai03/Bt03) | Giao diện thích ứng với kích thước màn hình | ScreenApp |
+| [Bt04](Bai03/Bt04) | Lưu hồ sơ cá nhân | ProfileApp |
+| [Bt05](Bai03/Bt05) | Giám sát trạng thái thiết bị | DeviceStateApp |
+| [Bt06](Bai03/Bt06) | Quản lý ghi chú không cần mạng | OfflineNoteApp |
+| [Bt07](Bai03/Bt07) | Nhật ký hành trình GPS | GPSApp |
+
 ## Cách chạy
 
 ```bash

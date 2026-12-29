@@ -8,7 +8,12 @@ const TYPES = {
   bluetooth: 'Bluetooth',
   vpn: 'VPN',
   wimax: 'WiMAX',
-  none: 'Không có',
+};
+
+const typeOf = ({ online, type }) => {
+  if (!online) return 'Không có';
+  // Trình duyệt trên máy tính không cho biết loại mạng
+  return TYPES[type] ?? 'Không xác định';
 };
 
 // Trạng thái mạng: nền xanh khi có mạng, nền đỏ khi mất mạng
@@ -21,7 +26,7 @@ export default function NetworkCard({ network }) {
       <Ionicons name={network && !online ? 'cloud-offline' : 'globe'} size={86} color="#FFFFFF" />
       <View>
         <Text style={styles.title}>{title}</Text>
-        {network && <Text style={styles.type}>Loại kết nối: {TYPES[network.type] ?? 'Không xác định'}</Text>}
+        {network && <Text style={styles.type}>Loại kết nối: {typeOf(network)}</Text>}
       </View>
     </View>
   );
