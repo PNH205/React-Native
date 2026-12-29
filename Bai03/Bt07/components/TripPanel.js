@@ -7,14 +7,15 @@ import RouteMap from './RouteMap';
 // Hành trình đang ghi: đường đi, quãng đường và thời gian
 export default function TripPanel({ trip, onStart, onFinish }) {
   const [now, setNow] = useState(Date.now());
+  const startedAt = trip?.startedAt;
 
   // Đồng hồ chỉ chạy khi đang ghi hành trình
   useEffect(() => {
-    if (!trip) return;
+    if (!startedAt) return;
     setNow(Date.now());
     const timer = setInterval(() => setNow(Date.now()), 1000);
     return () => clearInterval(timer);
-  }, [trip?.startedAt]);
+  }, [startedAt]);
 
   if (!trip) return <Button label="Bắt đầu hành trình" icon="play" onPress={onStart} />;
 
@@ -28,7 +29,7 @@ export default function TripPanel({ trip, onStart, onFinish }) {
         </View>
         <View>
           <Text style={styles.label}>Thời gian</Text>
-          <Text style={styles.number}>{formatDuration(now - trip.startedAt)}</Text>
+          <Text style={styles.number}>{formatDuration(now - startedAt)}</Text>
         </View>
       </View>
       <Button label="Kết thúc hành trình" icon="stop" dark onPress={onFinish} />
