@@ -26,8 +26,8 @@ const styles = StyleSheet.create({
   pressed: { opacity: 0.7 },
   picture: { height: 210, alignItems: 'center', justifyContent: 'flex-end', borderTopLeftRadius: 90, borderTopRightRadius: 90, borderBottomLeftRadius: 26, borderBottomRightRadius: 26 },
   image: { width: '92%', height: 176, marginBottom: 4 },
-  name: { marginTop: 12, paddingRight: 48, fontSize: 17, lineHeight: 22, fontWeight: '700', color: INK },
-  price: { marginTop: 2, paddingRight: 48, fontSize: 16, color: INK },
+  name: { marginTop: 12, paddingRight: 56, fontSize: 17, lineHeight: 22, fontWeight: '700', color: INK },
+  price: { marginTop: 2, paddingRight: 56, fontSize: 16, color: INK },
   add: { position: 'absolute', right: 0, bottom: 0, width: 46, height: 46, borderRadius: 23, alignItems: 'center', justifyContent: 'center', backgroundColor: FOREST },
   addPressed: { transform: [{ scale: 0.88 }] },
 });
