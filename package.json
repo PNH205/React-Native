@@ -3,6 +3,7 @@
   "private": true,
   "workspaces": [
     "Bai02/*",
-    "Bai03/*"
+    "Bai03/*",
+    "Bai04/*"
   ]
 }
