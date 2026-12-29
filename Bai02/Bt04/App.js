@@ -30,9 +30,9 @@ function Tabs() {
         headerShown: false,
         tabBarActiveTintColor: LIME,
         tabBarInactiveTintColor: SOFT,
-        tabBarLabelStyle: { fontSize: 12.5, lineHeight: 18, fontWeight: '600' },
+        tabBarLabelStyle: { fontSize: 12.5, lineHeight: 20, fontWeight: '600' },
         // Cộng thêm phần an toàn ở đáy máy để nhãn không bị che
-        tabBarStyle: { height: 66 + bottom, paddingTop: 6, paddingBottom: 8 + bottom, backgroundColor: SURFACE, borderTopWidth: 0 },
+        tabBarStyle: { height: 74 + bottom, paddingTop: 6, paddingBottom: 10 + bottom, backgroundColor: SURFACE, borderTopWidth: 0 },
       }}
     >
       <Tab.Screen name="Trang chủ" component={HomeScreen} options={{ tabBarIcon: tabIcon('home') }} />
